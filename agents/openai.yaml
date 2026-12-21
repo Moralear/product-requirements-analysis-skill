@@ -1,0 +1,7 @@
+interface:
+  display_name: "产品 PRD 写作与评审"
+  short_description: "从业务材料梳理需求，按职能编写和评审产品、Agent、RAG 规格"
+  brand_color: "#10665B"
+  default_prompt: "请用 $write-product-prd 整理我提供的材料，先核对版本和用户任务，再按需编写或评审 PRD。常规取舍自行处理，只提示会影响范围、权限和验收的关键问题。"
+policy:
+  allow_implicit_invocation: false

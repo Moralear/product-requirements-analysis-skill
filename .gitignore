@@ -1,0 +1,20 @@
+# Desktop and editor metadata
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local installations and unpublished materials
+/.agents/
+/.codex/
+/work/
+/private/
+/outputs/
+.env
+.env.*
+!.env.example
+*.log
+*.zip
