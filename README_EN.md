@@ -1,4 +1,4 @@
-# write-product-prd
+# 产品需求分析skill
 
 [简体中文](README.md) · [Examples](examples/02-room-booking.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
 
@@ -9,20 +9,20 @@ The instructions, templates, and worked examples are in Chinese. The skill follo
 ## Install in Codex
 
 1. Download and extract the repository. Find the folder that directly contains `SKILL.md`.
-2. Copy that folder to **one** of the locations below. Keep the folder name `write-product-prd` and its contents intact. Check for an existing copy before replacing anything.
-3. Type `$write-product-prd` in Codex to select the skill. Restart Codex if it does not appear.
+2. Copy that folder to **one** of the locations below. Keep the folder name `product-requirements-analysis-skill` and its contents intact. Check for an existing copy before replacing anything.
+3. Type `$product-requirements-analysis-skill` in Codex to select the skill. Restart Codex if it does not appear.
 
 | Scope | Entry file after installation |
 |---|---|
-| One project | `.agents/skills/write-product-prd/SKILL.md` under the project root |
-| Current user | `~/.agents/skills/write-product-prd/SKILL.md` |
+| One project | `.agents/skills/product-requirements-analysis-skill/SKILL.md` under the project root |
+| Current user | `~/.agents/skills/product-requirements-analysis-skill/SKILL.md` |
 
 [Configuration](agents/openai.yaml) disables implicit invocation. Mention the skill explicitly in your request. See the [official Codex guide](https://developers.openai.com/codex/skills/).
 
 ## Try it
 
 ```text
-$write-product-prd
+$product-requirements-analysis-skill
 Every time a language lesson advances, learners have to set the playback speed again.
 Keep a manual speed selection for the same account, course, and playback session.
 Reset to 1.0× on a change of account or course, or when the session ends.

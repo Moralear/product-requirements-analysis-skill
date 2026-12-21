@@ -1,5 +1,9 @@
 # 更新记录
 
+## 项目更名
+
+- 显示名改为「产品需求分析skill」。仓库、安装目录和调用名统一为 `product-requirements-analysis-skill`。已安装旧版的用户更新时，请将安装目录从 `write-product-prd` 改为 `product-requirements-analysis-skill`，并使用 `$product-requirements-analysis-skill` 调用。
+
 ## 1.0.1
 
 - 提供中文与英文使用说明、项目级和用户级安装方式。

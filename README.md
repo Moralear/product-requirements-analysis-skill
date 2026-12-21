@@ -1,4 +1,4 @@
-# write-product-prd
+# 产品需求分析skill
 
 [English](README_EN.md) · [示例](examples/02-room-booking.md) · [更新记录](CHANGELOG.md) · [MIT 许可证](LICENSE)
 
@@ -15,13 +15,13 @@
 ## 安装到 Codex
 
 1. 下载并解压仓库，或使用本地副本。找到直接包含 `SKILL.md` 的目录。
-2. 选择下列一个位置，将该目录复制过去并命名为 `write-product-prd`。保留目录中的文件结构。若已有同名版本，先备份并确认要使用的版本。
-3. 在 Codex 输入 `$write-product-prd` 并选择该技能。若列表尚未刷新，重启 Codex。
+2. 选择下列一个位置，将该目录复制过去并命名为 `product-requirements-analysis-skill`。保留目录中的文件结构。若已有同名版本，先备份并确认要使用的版本。
+3. 在 Codex 输入 `$product-requirements-analysis-skill` 并选择该技能。若列表尚未刷新，重启 Codex。
 
 | 生效范围 | 复制后的入口文件 |
 |---|---|
-| 单个项目 | 项目根目录下的 `.agents/skills/write-product-prd/SKILL.md` |
-| 当前用户 | `~/.agents/skills/write-product-prd/SKILL.md` |
+| 单个项目 | 项目根目录下的 `.agents/skills/product-requirements-analysis-skill/SKILL.md` |
+| 当前用户 | `~/.agents/skills/product-requirements-analysis-skill/SKILL.md` |
 
 本仓库在 [Codex 配置](agents/openai.yaml) 中关闭了隐式调用。使用时请明确点名。安装和调用方式见 [Codex 官方指南](https://developers.openai.com/codex/skills/)。
 
@@ -30,7 +30,7 @@
 将下面的内容复制到 Codex，无需附件。
 
 ```text
-$write-product-prd
+$product-requirements-analysis-skill
 用户反馈，学习外语时每次自动切到下一课都要重新调倍速。
 本期只在同一账号、同一课程、同一次播放会话中保留手动选择的倍速。
 切换课程、切换账号或结束会话后恢复 1.0 倍。请写一页 PRD，包含一个容易漏掉的反例。

@@ -7,7 +7,7 @@
 ## 试用输入
 
 ```text
-$write-product-prd
+$product-requirements-analysis-skill
 帮图书馆设计一个预约助手。读者说“7 月 15 日下午两点到四点，
 帮我找一间有白板的两人室，最好靠窗，找到就帮我订。”
 资料里的日期均在同一年，使用当地时间。读者身份已核验。
